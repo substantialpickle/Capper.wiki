@@ -1,4 +1,3 @@
-# Specification Guide
 A guide explaining all valid options for the `.toml` specification file.
 
 #### What's does "Expressed as a factor of `base_font_height`" mean?
